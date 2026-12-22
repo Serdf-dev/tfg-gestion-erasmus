@@ -15,11 +15,9 @@
 
 ### Issues
 
-Los tres primeros siguen el orden de prioridad anotado a mano; los otros dos no tienen número.
 
-1. Montar el entorno Python, el repositorio, GitHub Projects y una CI mínima.
-2. Probar PyMuPDF y pdfplumber con 3–5 LA reales y comparar cómo extraen la tabla de asignaturas.
-3. Conseguir acceso al servidor del SIMD (vLLM) y hacer una primera llamada al modelo («Hola Mundo»).
-
+- Montar el entorno Python, el repositorio, GitHub Projects y una CI mínima.
+- Probar PyMuPDF y pdfplumber con 3–5 LA reales y comparar cómo extraen la tabla de asignaturas.
+- Conseguir acceso al servidor del SIMD (vLLM) y hacer una primera llamada al modelo («Hola Mundo»).
 - Probar la salida estructurada (JSON con esquema) del LLM y validarla con Pydantic.
 - Leer una copia del Excel de cupos con openpyxl y analizar su estructura: hojas, celdas combinadas, macros.

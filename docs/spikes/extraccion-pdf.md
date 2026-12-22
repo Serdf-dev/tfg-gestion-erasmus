@@ -59,8 +59,14 @@ texto que recibiría el LLM.
 
 ## Análisis
 
-- La estrategia `text` falla en ambas porque inventa columnas y parte palabras: «Bases de Datos» sale
-  como `Bases de Da` y `tos`.
+- Con `text`, un 0 no significa que no se lea nada. Ambas librerías separan bien códigos, semestres y
+  ECTS, pero parten los nombres («Bases de Datos» sale como `Bases de Da` y `tos`) y reparten la
+  cabecera en varias filas. Nuestro intérprete exige la cabecera completa en una sola fila; si no la
+  reconoce, descarta la tabla entera y todos sus campos cuentan como fallo.
+- «Otra plantilla» funciona con `text` porque sus títulos son cortos y caben en una línea, igual que
+  los nombres. El acierto se debe a ese diseño sencillo, no a que `text` sea fiable.
+- Un intérprete más tolerante recuperaría parte de los campos con `text`, pero tendría que recomponer
+  los nombres partidos. No se ha probado.
 - pdfplumber lee el texto línea a línea. Si un nombre ocupa dos, intercala el semestre y los ECTS.
   PyMuPDF sigue el orden interno del PDF, que aquí va celda a celda; otro programa podría guardarlo
   en otro orden.
